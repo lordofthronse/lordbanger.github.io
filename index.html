@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Official personal website of Ayden Baghi Zadeh — personal profile, professional activities and automotive work with SEVEN MOTORS.">
+<meta name="theme-color" content="#0b0b0b">
+<title>Ayden Baghi Zadeh — Official Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0b;--panel:#121212;--white:#f5f5f2;--muted:#a6a6a1;--line:#292929;--soft:#deded8;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:14px;letter-spacing:.19em;font-weight:700}.navlinks{display:flex;gap:28px;color:#c5c5bf;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.navright{display:flex;align-items:center;gap:18px}.lang{border:1px solid #444;background:transparent;color:#fff;padding:8px 12px;border-radius:2px;cursor:pointer;font:inherit;font-size:11px;letter-spacing:.1em}
+.hero{min-height:690px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding:85px 0 90px}.eyebrow{color:#aaa;font-size:11px;letter-spacing:.28em;text-transform:uppercase}.hero h1{font-size:clamp(48px,7vw,90px);line-height:.98;letter-spacing:-.065em;margin:24px 0 26px;font-weight:500}.hero h1 span{display:block;color:#888}.intro{max-width:490px;color:#b9b9b3;font-size:16px;line-height:1.9}.actions{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border:1px solid #eee;font-size:11px;letter-spacing:.13em;text-transform:uppercase;transition:.2s}.btn.primary{background:#f3f3ef;color:#0b0b0b}.btn:hover{transform:translateY(-2px)}.portrait{height:510px;border:1px solid #333;background:linear-gradient(145deg,#202020,#111 55%,#080808);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}.portrait:before{content:"";position:absolute;width:68%;height:82%;border:1px solid #555;transform:rotate(7deg)}.portrait:after{content:"ABZ";position:absolute;font-size:clamp(80px,14vw,180px);font-weight:700;letter-spacing:-.12em;color:#292929}.portrait-note{position:absolute;bottom:20px;left:22px;color:#888;font-size:10px;letter-spacing:.2em;text-transform:uppercase;z-index:1}
+.section{padding:105px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}.kicker{font-size:10px;letter-spacing:.25em;color:#888;text-transform:uppercase}.section h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.05em;line-height:1.05;font-weight:500;margin:12px 0 0}.section-lead{max-width:400px;color:var(--muted);font-size:14px;line-height:1.9}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}.about-copy{font-size:17px;color:#c9c9c3;line-height:2}.facts{border-top:1px solid var(--line)}.fact{display:flex;justify-content:space-between;padding:17px 0;border-bottom:1px solid var(--line);gap:20px;font-size:13px}.fact span:first-child{color:#858580}.fact span:last-child{text-align:right}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{border:1px solid var(--line);padding:30px;min-height:245px;background:linear-gradient(145deg,#141414,#0c0c0c)}.card-no{font-size:10px;color:#777;letter-spacing:.2em}.card h3{font-size:27px;font-weight:500;letter-spacing:-.04em;margin:35px 0 10px}.card p{color:#999;font-size:13px;max-width:390px;line-height:1.9;margin:0}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:12px}.gallery-item{height:245px;border:1px solid #303030;background:linear-gradient(135deg,#1b1b1b,#0c0c0c);display:flex;align-items:end;padding:18px;color:#777;font-size:10px;letter-spacing:.18em;text-transform:uppercase}.gallery-item:first-child{height:330px;grid-row:span 2}
+.contact{display:flex;justify-content:space-between;align-items:center;gap:30px;border:1px solid #3a3a3a;padding:42px}.contact h2{margin:10px 0;font-size:clamp(30px,4vw,48px)}.contact p{color:#999;font-size:13px}.socials{display:flex;gap:20px;flex-wrap:wrap;margin-top:22px}.socials a{font-size:11px;letter-spacing:.1em;border-bottom:1px solid #666;padding-bottom:5px}
+footer{padding:28px 0;color:#777;font-size:10px;letter-spacing:.14em;display:flex;justify-content:space-between;gap:20px}
+[dir=rtl] body,[dir=rtl] .intro,[dir=rtl] .about-copy,[dir=rtl] .section-lead,[dir=rtl] .card p{font-family:"Vazirmatn",sans-serif}[dir=rtl] .hero h1{letter-spacing:0;line-height:1.25}[dir=rtl] .navlinks{letter-spacing:0;text-transform:none}[dir=rtl] .section h2{letter-spacing:0}[dir=rtl] .fact span:last-child{text-align:left}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:65px 0}.portrait{height:360px;grid-row:1}.hero-copy{grid-row:2}.about-grid{grid-template-columns:1fr;gap:35px}.section{padding:75px 0}.section-head{display:block}.section-lead{margin-top:20px}.gallery{grid-template-columns:1fr 1fr}.gallery-item:first-child{grid-column:span 2;grid-row:auto;height:260px}.gallery-item{height:180px}.contact{display:block;padding:28px}.contact .btn{margin-top:20px}}
+@media(max-width:480px){.wrap{width:calc(100% - 32px)}nav{height:70px}.hero h1{font-size:54px}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery-item:first-child{grid-column:span 2}footer{display:block;line-height:2.2}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#home">AYDEN BAGHI ZADEH</a>
+  <div class="navlinks"><a href="#about" data-en="About" data-fa="درباره من">About</a><a href="#work" data-en="Professional" data-fa="فعالیت حرفه‌ای">Professional</a><a href="#gallery" data-en="Gallery" data-fa="گالری">Gallery</a><a href="#contact" data-en="Contact" data-fa="ارتباط">Contact</a></div>
+  <div class="navright"><button class="lang" id="langBtn" type="button">فارسی</button></div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow" data-en="Personal & Professional Profile" data-fa="وب‌سایت رسمی و پروفایل حرفه‌ای">Personal & Professional Profile</div>
+    <h1>Ayden <span>Baghi Zadeh.</span></h1>
+    <p class="intro" data-en="A personal space documenting my interests, professional journey and work in the automotive field." data-fa="فضای رسمی من برای معرفی علایق، مسیر حرفه‌ای و فعالیت‌هایم در حوزه خودرو.">A personal space documenting my interests, professional journey and work in the automotive field.</p>
+    <div class="actions"><a class="btn primary" href="#about" data-en="Discover more" data-fa="بیشتر بشناسید">Discover more</a><a class="btn" href="#contact" data-en="Get in touch" data-fa="ارتباط با من">Get in touch</a></div>
+  </div>
+  <div class="portrait" role="img" aria-label="Portrait placeholder for Ayden Baghi Zadeh"><span class="portrait-note" data-en="Portrait image to be added" data-fa="تصویر پرتره در این بخش قرار می‌گیرد">Portrait image to be added</span></div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-head"><div><div class="kicker" data-en="01 / About" data-fa="۰۱ / درباره من">01 / About</div><h2 data-en="A little about me." data-fa="درباره من.">A little about me.</h2></div><p class="section-lead" data-en="A concise introduction, built around verified details and an evolving professional story." data-fa="معرفی کوتاه بر پایه اطلاعات دقیق و مسیر حرفه‌ای در حال شکل‌گیری.">A concise introduction, built around verified details and an evolving professional story.</p></div>
+  <div class="about-grid">
+    <p class="about-copy" data-en="I’m Ayden Baghi Zadeh. My interests include business, the automotive market and building meaningful professional connections. This website is the central place to find my public profile and official links." data-fa="من آیدین باقی‌زاده هستم. به کسب‌وکار، بازار خودرو و ایجاد ارتباطات حرفه‌ای علاقه‌مندم. این وب‌سایت مرجع اصلی برای آشنایی با من، فعالیت‌هایم و راه‌های ارتباطی رسمی است.">I’m Ayden Baghi Zadeh. My interests include business, the automotive market and building meaningful professional connections. This website is the central place to find my public profile and official links.</p>
+    <div class="facts"><div class="fact"><span data-en="Name" data-fa="نام">Name</span><span>Ayden Baghi Zadeh</span></div><div class="fact"><span data-en="Field" data-fa="حوزه فعالیت">Field</span><span data-en="Business / Automotive" data-fa="کسب‌وکار / خودرو">Business / Automotive</span></div><div class="fact"><span data-en="Automotive brand" data-fa="برند خودرویی">Automotive brand</span><span>SEVEN MOTORS</span></div><div class="fact"><span data-en="Website" data-fa="وب‌سایت">Website</span><span>aydenbaghizadeh.com</span></div></div>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <div class="section-head"><div><div class="kicker" data-en="02 / Professional" data-fa="۰۲ / فعالیت حرفه‌ای">02 / Professional</div><h2 data-en="Business & automotive." data-fa="کسب‌وکار و خودرو.">Business & automotive.</h2></div><p class="section-lead" data-en="A growing professional profile focused on automotive activity, market knowledge and connecting buyers with opportunities." data-fa="معرفی فعالیت حرفه‌ای با تمرکز بر حوزه خودرو، شناخت بازار و ارتباط میان خریداران و فرصت‌های مناسب.">A growing professional profile focused on automotive activity, market knowledge and connecting buyers with opportunities.</p></div>
+  <div class="cards">
+    <article class="card"><div class="card-no">01 — AUTOMOTIVE</div><h3>SEVEN MOTORS</h3><p data-en="Automotive content, vehicle introductions and market-related activity. Follow the official page for updates." data-fa="محتوای خودرویی، معرفی خودروها و فعالیت‌های مرتبط با بازار. برای دنبال کردن تازه‌ها به صفحه رسمی مراجعه کنید.">Automotive content, vehicle introductions and market-related activity. Follow the official page for updates.</p></article>
+    <article class="card"><div class="card-no">02 — BUSINESS</div><h3 data-en="Business interests" data-fa="علایق کسب‌وکار">Business interests</h3><p data-en="An ongoing interest in business development, communication and building long-term professional relationships." data-fa="علاقه‌مندی مستمر به توسعه کسب‌وکار، ارتباطات و ایجاد روابط حرفه‌ای بلندمدت.">An ongoing interest in business development, communication and building long-term professional relationships.</p></article>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="section-head"><div><div class="kicker" data-en="03 / Gallery" data-fa="۰۳ / گالری">03 / Gallery</div><h2 data-en="Selected moments." data-fa="تصاویر منتخب.">Selected moments.</h2></div><p class="section-lead" data-en="A curated collection of portraits, professional moments and automotive work." data-fa="مجموعه‌ای منتخب از پرتره‌ها، لحظات کاری و فعالیت‌های خودرویی.">A curated collection of portraits, professional moments and automotive work.</p></div>
+  <div class="gallery"><div class="gallery-item" data-en="Main portrait — replace with your photo" data-fa="پرتره اصلی — با عکس شما جایگزین شود">Main portrait — replace with your photo</div><div class="gallery-item" data-en="Professional life" data-fa="فعالیت حرفه‌ای">Professional life</div><div class="gallery-item" data-en="Automotive" data-fa="خودرو">Automotive</div><div class="gallery-item" data-en="Behind the scenes" data-fa="پشت صحنه">Behind the scenes</div><div class="gallery-item" data-en="Selected work" data-fa="نمونه فعالیت‌ها">Selected work</div></div>
+</section>
+
+<section class="section" id="contact">
+  <div class="contact"><div><div class="kicker" data-en="04 / Contact" data-fa="۰۴ / ارتباط">04 / Contact</div><h2 data-en="Let’s connect." data-fa="در ارتباط باشیم.">Let’s connect.</h2><p data-en="For professional inquiries and collaborations, reach me through my official social channels." data-fa="برای ارتباطات حرفه‌ای و همکاری، از طریق صفحات رسمی من پیام دهید.">For professional inquiries and collaborations, reach me through my official social channels.</p><div class="socials"><a href="https://www.instagram.com/thesevenmotors/" target="_blank" rel="noopener">SEVEN MOTORS ↗</a><a href="#" aria-label="Personal Instagram link to be added">PERSONAL INSTAGRAM ↗</a><a href="#" aria-label="LinkedIn link to be added">LINKEDIN ↗</a></div></div><a class="btn primary" href="https://www.instagram.com/thesevenmotors/" target="_blank" rel="noopener" data-en="Visit SEVEN MOTORS" data-fa="مشاهده SEVEN MOTORS">Visit SEVEN MOTORS</a></div>
+</section>
+</main>
+<footer><span>© <span id="year"></span> AYDEN BAGHI ZADEH</span><span data-en="PERSONAL WEBSITE · ALL RIGHTS RESERVED" data-fa="وب‌سایت شخصی · تمامی حقوق محفوظ است">PERSONAL WEBSITE · ALL RIGHTS RESERVED</span></footer>
+</div>
+<script>
+const btn=document.getElementById('langBtn');let lang='en';
+function setLang(next){lang=next;document.documentElement.lang=next;document.documentElement.dir=next==='fa'?'rtl':'ltr';document.querySelectorAll('[data-en]').forEach(el=>{el.textContent=el.dataset[next]||el.dataset.en});btn.textContent=next==='en'?'فارسی':'English';document.title=next==='en'?'Ayden Baghi Zadeh — Official Website':'آیدین باقی‌زاده — وب‌سایت رسمی'}
+btn.addEventListener('click',()=>setLang(lang==='en'?'fa':'en'));document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
